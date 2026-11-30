@@ -40,8 +40,8 @@
     "company_name": "AIO",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-11-29",
-    "filed_at": "2026-11-29"
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-11-30"
   },
   {
     "politician_name": "Tim Moore",
@@ -51,8 +51,8 @@
     "company_name": "VZ",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-11-29",
-    "filed_at": "2026-11-29"
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-11-30"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -62,8 +62,41 @@
     "company_name": "WHR",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-11-29",
-    "filed_at": "2026-11-29"
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-11-30"
+  },
+  {
+    "politician_name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "HD",
+    "company_name": "Home Depot, Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-24",
+    "filed_at": "2026-11-25"
+  },
+  {
+    "politician_name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "LRCX",
+    "company_name": "Lam Research Corporation - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-24",
+    "filed_at": "2026-11-25"
+  },
+  {
+    "politician_name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "PG",
+    "company_name": "Procter & Gamble Company",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-24",
+    "filed_at": "2026-11-25"
   },
   {
     "politician_name": "Jennifer McClellan",
