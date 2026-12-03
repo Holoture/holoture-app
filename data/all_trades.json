@@ -40,8 +40,8 @@
     "company_name": "AIO",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-02",
-    "filed_at": "2026-12-02"
+    "traded_at": "2026-12-03",
+    "filed_at": "2026-12-03"
   },
   {
     "politician_name": "Tim Moore",
@@ -51,8 +51,8 @@
     "company_name": "VZ",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-02",
-    "filed_at": "2026-12-02"
+    "traded_at": "2026-12-03",
+    "filed_at": "2026-12-03"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -62,8 +62,8 @@
     "company_name": "WHR",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-02",
-    "filed_at": "2026-12-02"
+    "traded_at": "2026-12-03",
+    "filed_at": "2026-12-03"
   },
   {
     "politician_name": "David J. Taylor",
@@ -218,6 +218,358 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-09",
     "filed_at": "2026-11-09"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ACN",
+    "company_name": "Accenture plc Class A Ordinary Shares",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "GOOGL",
+    "company_name": "Alphabet Inc. - Class A Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "AMZN",
+    "company_name": "Amazon.com, Inc. - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ARMK",
+    "company_name": "Aramark Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "BJ",
+    "company_name": "BJ's Wholesale Club Holdings, Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CACI",
+    "company_name": "CACI International, Inc. Class A",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CDW",
+    "company_name": "CDW Corporation - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CSGP",
+    "company_name": "CoStar Group, Inc. - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ICE",
+    "company_name": "Intercontinental Exchange Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ISRG",
+    "company_name": "Intuitive Surgical, Inc. - Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "J",
+    "company_name": "Jacobs Solutions Inc. Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "JPM",
+    "company_name": "JP Morgan Chase & Co. Common",
+    "trade_type": "SELL",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "KLAC",
+    "company_name": "KLA Corporation - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "LOW",
+    "company_name": "Lowe's Companies, Inc. Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MA",
+    "company_name": "Mastercard Incorporated Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MCK",
+    "company_name": "McKesson Corporation Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MRK",
+    "company_name": "Merck & Company, Inc. Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation - Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MCO",
+    "company_name": "Moody's Corporation Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NOC",
+    "company_name": "Northrop Grumman Corporation",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PANW",
+    "company_name": "Palo Alto Networks, Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PEP",
+    "company_name": "Pepsico, Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PNC",
+    "company_name": "PNC Financial Services Group, Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PG",
+    "company_name": "Procter & Gamble Company",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "QCOM",
+    "company_name": "QUALCOMM Incorporated - Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NOW",
+    "company_name": "ServiceNow, Inc. Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "TMO",
+    "company_name": "Thermo Fisher Scientific Inc Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "TJX",
+    "company_name": "TJX Companies, Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "TDG",
+    "company_name": "Transdigm Group Incorporated",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "URI",
+    "company_name": "United Rentals, Inc. Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "UNH",
+    "company_name": "UnitedHealth Group Incorporated",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "VRTX",
+    "company_name": "Vertex Pharmaceuticals Incorporated",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-06",
+    "filed_at": "2026-11-16"
   },
   {
     "politician_name": "David J. Taylor",
@@ -27190,6 +27542,39 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2025-04-11",
     "filed_at": "2025-08-11"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MCK",
+    "company_name": "MCK",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2025-04-04",
+    "filed_at": "2025-04-04"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "TMO",
+    "company_name": "Thermo Fisher Scientific Inc Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2025-04-04",
+    "filed_at": "2025-04-04"
+  },
+  {
+    "politician_name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "VEEV",
+    "company_name": "Veeva Systems Inc. Class A Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2025-04-04",
+    "filed_at": "2025-04-04"
   },
   {
     "politician_name": "Valerie Hoyle",
