@@ -40,8 +40,8 @@
     "company_name": "AIO",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-06",
-    "filed_at": "2026-12-06"
+    "traded_at": "2026-12-07",
+    "filed_at": "2026-12-07"
   },
   {
     "politician_name": "Tim Moore",
@@ -51,8 +51,8 @@
     "company_name": "VZ",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-06",
-    "filed_at": "2026-12-06"
+    "traded_at": "2026-12-07",
+    "filed_at": "2026-12-07"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -62,8 +62,8 @@
     "company_name": "WHR",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-06",
-    "filed_at": "2026-12-06"
+    "traded_at": "2026-12-07",
+    "filed_at": "2026-12-07"
   },
   {
     "politician_name": "Harriet Hageman",
@@ -198,6 +198,17 @@
     "filed_at": "2026-11-19"
   },
   {
+    "politician_name": "Lloyd Doggett",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PG",
+    "company_name": "Procter & Gamble Company",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-16",
+    "filed_at": "2026-12-04"
+  },
+  {
     "politician_name": "Kevin Hern",
     "party": "Republican",
     "chamber": "House",
@@ -207,6 +218,17 @@
     "amount_range": "Unknown",
     "traded_at": "2026-11-16",
     "filed_at": "2026-11-19"
+  },
+  {
+    "politician_name": "Mike Kelly",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "MCD",
+    "company_name": "SP McDonald's Corporation Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-04"
   },
   {
     "politician_name": "Michael Rulli",
@@ -977,6 +999,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-10-29",
     "filed_at": "2026-10-29"
+  },
+  {
+    "politician_name": "Greg Steube",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "PNFP",
+    "company_name": "SP Pinnacle Financial Partners, Inc. -",
+    "trade_type": "SELL",
+    "amount_range": "Unknown",
+    "traded_at": "2026-10-29",
+    "filed_at": "2026-11-30"
   },
   {
     "politician_name": "Michael Rulli",
