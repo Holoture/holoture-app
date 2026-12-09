@@ -40,8 +40,8 @@
     "company_name": "AIO",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-08",
-    "filed_at": "2026-12-08"
+    "traded_at": "2026-12-09",
+    "filed_at": "2026-12-09"
   },
   {
     "politician_name": "Tim Moore",
@@ -51,8 +51,8 @@
     "company_name": "VZ",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-08",
-    "filed_at": "2026-12-08"
+    "traded_at": "2026-12-09",
+    "filed_at": "2026-12-09"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -62,8 +62,52 @@
     "company_name": "WHR",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-08",
-    "filed_at": "2026-12-08"
+    "traded_at": "2026-12-09",
+    "filed_at": "2026-12-09"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "BEP",
+    "company_name": "Limited Partnership Units",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "GLW",
+    "company_name": "GLW",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "META",
+    "company_name": "Meta Platforms, Inc. - Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-12-01"
   },
   {
     "politician_name": "Harriet Hageman",
@@ -154,6 +198,28 @@
     "filed_at": "2026-11-30"
   },
   {
+    "politician_name": "John J Mr III. McGuire",
+    "party": "Unknown",
+    "chamber": "House",
+    "ticker": "AMZN",
+    "company_name": "SP Amazon.com, Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-04"
+  },
+  {
+    "politician_name": "John J Mr III. McGuire",
+    "party": "Unknown",
+    "chamber": "House",
+    "ticker": "MSFT",
+    "company_name": "SP Microsoft Corporation - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-04"
+  },
+  {
     "politician_name": "Jennifer McClellan",
     "party": "Democrat",
     "chamber": "House",
@@ -242,6 +308,39 @@
     "filed_at": "2026-12-04"
   },
   {
+    "politician_name": "John J Mr III. McGuire",
+    "party": "Unknown",
+    "chamber": "House",
+    "ticker": "AVGO",
+    "company_name": "SP Broadcom Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-04"
+  },
+  {
+    "politician_name": "John J Mr III. McGuire",
+    "party": "Unknown",
+    "chamber": "House",
+    "ticker": "MU",
+    "company_name": "SP Micron Technology, Inc. - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-04"
+  },
+  {
+    "politician_name": "John J Mr III. McGuire",
+    "party": "Unknown",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVDA",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-04"
+  },
+  {
     "politician_name": "Michael Rulli",
     "party": "Republican",
     "chamber": "House",
@@ -251,6 +350,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-12",
     "filed_at": "2026-11-12"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "MRVL",
+    "company_name": "Marvell Technology, Inc. - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-11",
+    "filed_at": "2026-12-01"
   },
   {
     "politician_name": "Kevin Hern",
@@ -295,6 +405,17 @@
     "amount_range": "Unknown",
     "traded_at": "2026-11-10",
     "filed_at": "2026-11-19"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-10",
+    "filed_at": "2026-12-01"
   },
   {
     "politician_name": "Harriet Hageman",
@@ -702,6 +823,72 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-06",
     "filed_at": "2026-11-16"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "AMZN",
+    "company_name": "Amazon.com, Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-05",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "GEHC",
+    "company_name": "GE HealthCare Technologies Inc. -",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-05",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "META",
+    "company_name": "Meta Platforms, Inc. - Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-05",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-05",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "PFE",
+    "company_name": "Pfizer, Inc. Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-05",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "GWW",
+    "company_name": "W.W. Grainger, Inc. Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-05",
+    "filed_at": "2026-12-01"
   },
   {
     "politician_name": "David J. Taylor",
