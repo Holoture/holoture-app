@@ -40,8 +40,8 @@
     "company_name": "AIO",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-10",
-    "filed_at": "2026-12-10"
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "Tim Moore",
@@ -51,8 +51,8 @@
     "company_name": "VZ",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-10",
-    "filed_at": "2026-12-10"
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -62,7 +62,29 @@
     "company_name": "WHR",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-10",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "T",
+    "company_name": "AT&T Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-09",
+    "filed_at": "2026-12-10"
+  },
+  {
+    "politician_name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "JPM",
+    "company_name": "JP Morgan Chase & Co. Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-09",
     "filed_at": "2026-12-10"
   },
   {
@@ -229,6 +251,17 @@
     "amount_range": "Unknown",
     "traded_at": "2026-11-19",
     "filed_at": "2026-11-19"
+  },
+  {
+    "politician_name": "Jake Auchincloss",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "STT",
+    "company_name": "STT",
+    "trade_type": "UNKNOWN",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-17",
+    "filed_at": "2026-11-17"
   },
   {
     "politician_name": "Harriet Hageman",
