@@ -33,6 +33,17 @@
     "filed_at": "2026-01-21"
   },
   {
+    "politician_name": "Josh Gottheimer",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MSFT",
+    "company_name": "JT Microsoft Corporation - Common",
+    "trade_type": "SELL",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-12-18",
+    "filed_at": "2026-11-11"
+  },
+  {
     "politician_name": "Kevin Hern",
     "party": "Republican",
     "chamber": "House",
@@ -88,6 +99,94 @@
     "filed_at": "2026-12-10"
   },
   {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "BNS",
+    "company_name": "Bank Nova Scotia Halifax Pfd 3",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "BOOT",
+    "company_name": "Boot Barn Holdings, Inc. Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "COMP",
+    "company_name": "Compass, Inc. Class A Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CYTK",
+    "company_name": "Cytokinetics, Incorporated - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ETN",
+    "company_name": "ETN",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "SHAK",
+    "company_name": "Shake Shack, Inc. Class A Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "DSGX",
+    "company_name": "The Descartes Systems Group Inc. -",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "UFPI",
+    "company_name": "UFP Industries, Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-11"
+  },
+  {
     "politician_name": "Jonathan Jackson",
     "party": "Democrat",
     "chamber": "House",
@@ -141,6 +240,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-30",
     "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "FINMF",
+    "company_name": "LEONARDO SPA ORD",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-27",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "Harriet Hageman",
@@ -220,6 +330,39 @@
     "filed_at": "2026-11-25"
   },
   {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PBT",
+    "company_name": "PBT Land and Minerals, Inc. Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-23",
+    "filed_at": "2026-12-15"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "TDY",
+    "company_name": "TDY",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-23",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "UTZ",
+    "company_name": "Utz Brands Inc Class A Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-23",
+    "filed_at": "2026-12-11"
+  },
+  {
     "politician_name": "Debbie Dingell",
     "party": "Democrat",
     "chamber": "House",
@@ -229,6 +372,391 @@
     "amount_range": "$15,001 - $50,000",
     "traded_at": "2026-11-23",
     "filed_at": "2026-11-30"
+  },
+  {
+    "politician_name": "Josh Gottheimer",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "UTZ",
+    "company_name": "JT Utz Brands Inc Class A Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-23",
+    "filed_at": "2026-12-04"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ACN",
+    "company_name": "Accenture plc Class A Ordinary Shares",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ARE",
+    "company_name": "ARE",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "APP",
+    "company_name": "Applovin Corporation - Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ANET",
+    "company_name": "ANET",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "BE",
+    "company_name": "Bloom Energy Corporation Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CF",
+    "company_name": "CF",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CSCO",
+    "company_name": "CSCO",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "COHR",
+    "company_name": "Coherent Corp.",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "COIN",
+    "company_name": "Coinbase Global, Inc. - Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CMCSA",
+    "company_name": "Comcast Corporation - Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CRWD",
+    "company_name": "CrowdStrike Holdings, Inc. - Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "DELL",
+    "company_name": "Dell Technologies Inc. Class C",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "FDS",
+    "company_name": "FactSet Research Systems Inc.",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "FOXA",
+    "company_name": "Fox Corporation - Class A Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "GIS",
+    "company_name": "General Mills, Inc. Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PODD",
+    "company_name": "Insulet Corporation - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "IP",
+    "company_name": "International Paper Company",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "KLAC",
+    "company_name": "KLA Corporation - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "LITE",
+    "company_name": "Lumentum Holdings Inc. - Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MRVL",
+    "company_name": "Marvell Technology, Inc. - Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MRNA",
+    "company_name": "Moderna, Inc. - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MOS",
+    "company_name": "Mosaic Company",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NWS",
+    "company_name": "News Corporation - Class B Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVDA",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVDA",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "OKTA",
+    "company_name": "Okta, Inc. - Class A Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "PWR",
+    "company_name": "PWR",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "HOOD",
+    "company_name": "Robinhood Markets, Inc. - Class A",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "SKYD",
+    "company_name": "Skydance Corporation Class B",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "TTWO",
+    "company_name": "Take-Two Interactive Software, Inc. -",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "VZ",
+    "company_name": "VZ",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "WFC",
+    "company_name": "WFC",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "WDC",
+    "company_name": "Western Digital Corporation -",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "WDAY",
+    "company_name": "Workday, Inc. - Class A Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-20",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "John J Mr III. McGuire",
@@ -273,6 +801,28 @@
     "amount_range": "Unknown",
     "traded_at": "2026-11-17",
     "filed_at": "2026-11-17"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "KMX",
+    "company_name": "CarMax Inc",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-17",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "DB",
+    "company_name": "Deutsche Bank AG Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-17",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "Harriet Hageman",
@@ -330,6 +880,28 @@
     "filed_at": "2026-12-02"
   },
   {
+    "politician_name": "William R. IV. Timmons",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "SPCX",
+    "company_name": "- Class A Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-17",
+    "filed_at": "2026-11-19"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "HZN",
+    "company_name": "HZN",
+    "trade_type": "UNKNOWN",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-16",
+    "filed_at": "2026-12-11"
+  },
+  {
     "politician_name": "Lloyd Doggett",
     "party": "Democrat",
     "chamber": "House",
@@ -361,6 +933,149 @@
     "amount_range": "Unknown",
     "traded_at": "2026-11-16",
     "filed_at": "2026-11-19"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CHGCF",
+    "company_name": "Chugai Pharmaceutical Co Ltd",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-13",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MRAAF",
+    "company_name": "Murata Manufacturing Ordinary",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-13",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVDA",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-13",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "WUXIF",
+    "company_name": "WUXI APPTEC CO REG SHS H",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-13",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "AEIS",
+    "company_name": "AEIS",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ANET",
+    "company_name": "ANET",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CECO",
+    "company_name": "CECO Environmental Corp. -",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "EIX",
+    "company_name": "EIX",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ENPH",
+    "company_name": "Enphase Energy, Inc. - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NHI",
+    "company_name": "National Health Investors, Inc.",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NEO",
+    "company_name": "NeoGenomics, Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "DSGX",
+    "company_name": "The Descartes Systems Group Inc. -",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "YETI",
+    "company_name": "YETI Holdings, Inc. Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-12",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "Mike Kelly",
@@ -416,6 +1131,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-12",
     "filed_at": "2026-11-12"
+  },
+  {
+    "politician_name": "Josh Gottheimer",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MSFT",
+    "company_name": "JT Microsoft Corporation - Common",
+    "trade_type": "BUY",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-11",
+    "filed_at": "2026-12-04"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -482,6 +1208,39 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-10",
     "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "BE",
+    "company_name": "BE",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-09",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "COST",
+    "company_name": "Costco Wholesale Corporation -",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-09",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "VRT",
+    "company_name": "VRT",
+    "trade_type": "UNKNOWN",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-09",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "Harriet Hageman",
@@ -891,6 +1650,17 @@
     "filed_at": "2026-11-16"
   },
   {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ALKT",
+    "company_name": "Alkami Technology, Inc. - Common",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-05",
+    "filed_at": "2026-12-11"
+  },
+  {
     "politician_name": "Maria Elvira Salazar",
     "party": "Republican",
     "chamber": "House",
@@ -1056,6 +1826,17 @@
     "filed_at": "2026-11-04"
   },
   {
+    "politician_name": "Josh Gottheimer",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "CBZ",
+    "company_name": "JT CBIZ, Inc. Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-03",
+    "filed_at": "2026-12-04"
+  },
+  {
     "politician_name": "David J. Taylor",
     "party": "Republican",
     "chamber": "House",
@@ -1142,6 +1923,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-02",
     "filed_at": "2026-11-09"
+  },
+  {
+    "politician_name": "Gilbert Cisneros",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "SUPN",
+    "company_name": "SUPN",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-02",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "Jonathan Jackson",
