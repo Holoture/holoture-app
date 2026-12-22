@@ -40,8 +40,8 @@
     "company_name": "AIO",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-21",
-    "filed_at": "2026-12-21"
+    "traded_at": "2026-12-22",
+    "filed_at": "2026-12-22"
   },
   {
     "politician_name": "Tim Moore",
@@ -51,8 +51,8 @@
     "company_name": "VZ",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-21",
-    "filed_at": "2026-12-21"
+    "traded_at": "2026-12-22",
+    "filed_at": "2026-12-22"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -62,8 +62,8 @@
     "company_name": "WHR",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-21",
-    "filed_at": "2026-12-21"
+    "traded_at": "2026-12-22",
+    "filed_at": "2026-12-22"
   },
   {
     "politician_name": "Josh Gottheimer",
@@ -75,6 +75,248 @@
     "amount_range": "$15,001 - $50,000",
     "traded_at": "2026-12-18",
     "filed_at": "2026-11-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "ACN",
+    "company_name": "ACN",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "AEIS",
+    "company_name": "SP Advanced Energy Industries, Inc. -",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "ALB",
+    "company_name": "SP Albemarle Corporation Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "AEE",
+    "company_name": "SP Ameren Corporation Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "AXP",
+    "company_name": "SP American Express Company Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "AMAT",
+    "company_name": "SP Applied Materials, Inc. - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "ADSK",
+    "company_name": "SP Autodesk, Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "BKR",
+    "company_name": "SP Baker Hughes Company - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "BKNG",
+    "company_name": "SP Booking Holdings Inc. - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "AVGO",
+    "company_name": "SP Broadcom Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "DHR",
+    "company_name": "SP Danaher Corporation Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "DELL",
+    "company_name": "SP Dell Technologies Inc. Class C",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "ETN",
+    "company_name": "SP Eaton Corporation, PLC Ordinary",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "EVRG",
+    "company_name": "SP Evergy, Inc.",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "GEV",
+    "company_name": "SP GE Vernova Inc. Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "MPC",
+    "company_name": "MPC",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "NKE",
+    "company_name": "SP Nike, Inc. Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "SP NVIDIA Corporation - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "PANW",
+    "company_name": "SP Palo Alto Networks, Inc.",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "QCOM",
+    "company_name": "QCOM",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "VRT",
+    "company_name": "SP Vertiv Holdings, LLC Class A",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "VMRK",
+    "company_name": "of Beneficial Interest",
+    "trade_type": "SELL",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-11",
+    "filed_at": "2026-12-11"
   },
   {
     "politician_name": "David J. Taylor",
@@ -823,6 +1065,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-20",
     "filed_at": "2026-11-20"
+  },
+  {
+    "politician_name": "John James",
+    "party": "Republican",
+    "chamber": "House",
+    "ticker": "ANT",
+    "company_name": "SP Anthropic, PBC - Class A Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-19",
+    "filed_at": "2026-11-19"
   },
   {
     "politician_name": "Jennifer McClellan",
