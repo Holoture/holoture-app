@@ -40,8 +40,8 @@
     "company_name": "AIO",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-31",
-    "filed_at": "2026-12-31"
+    "traded_at": "2027-01-01",
+    "filed_at": "2027-01-01"
   },
   {
     "politician_name": "Tim Moore",
@@ -51,8 +51,8 @@
     "company_name": "VZ",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-31",
-    "filed_at": "2026-12-31"
+    "traded_at": "2027-01-01",
+    "filed_at": "2027-01-01"
   },
   {
     "politician_name": "Maria Elvira Salazar",
@@ -62,8 +62,8 @@
     "company_name": "WHR",
     "trade_type": "UNKNOWN",
     "amount_range": "Unknown",
-    "traded_at": "2026-12-31",
-    "filed_at": "2026-12-31"
+    "traded_at": "2027-01-01",
+    "filed_at": "2027-01-01"
   },
   {
     "politician_name": "Steve Cohen",
@@ -605,6 +605,28 @@
     "filed_at": "2026-12-11"
   },
   {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-10",
+    "filed_at": "2026-12-10"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "SPCX",
+    "company_name": "- Class A Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-10",
+    "filed_at": "2026-12-10"
+  },
+  {
     "politician_name": "David J. Taylor",
     "party": "Republican",
     "chamber": "House",
@@ -625,6 +647,39 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-12-09",
     "filed_at": "2026-12-10"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "GOOGL",
+    "company_name": "Alphabet Inc. - Class A Common",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-12-08",
+    "filed_at": "2026-12-08"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ANT",
+    "company_name": "Anthropic, PBC - Class A Common",
+    "trade_type": "BUY",
+    "amount_range": "Unknown",
+    "traded_at": "2026-12-08",
+    "filed_at": "2026-12-08"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "LULU",
+    "company_name": "lululemon athletica inc. - Common",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-12-08",
+    "filed_at": "2026-12-08"
   },
   {
     "politician_name": "Gilbert Cisneros",
@@ -713,6 +768,83 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-12-01",
     "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "GOOG",
+    "company_name": "Alphabet Inc. - Class C Capital Stock",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "AMZN",
+    "company_name": "Amazon.com, Inc. - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ANT",
+    "company_name": "Anthropic, PBC - Class A Common",
+    "trade_type": "BUY",
+    "amount_range": "Unknown",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation - Common",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "SPCX",
+    "company_name": "- Class A Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-12-01",
+    "filed_at": "2026-12-01"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "INTC",
+    "company_name": "Intel Corporation - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-11-30"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "SPCX",
+    "company_name": "- Class A Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-30",
+    "filed_at": "2026-11-30"
   },
   {
     "politician_name": "Kevin Hern",
@@ -1353,6 +1485,50 @@
     "filed_at": "2026-11-30"
   },
   {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "GOOG",
+    "company_name": "Alphabet Inc. - Class C Capital Stock",
+    "trade_type": "BUY",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-24",
+    "filed_at": "2026-11-24"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ANT",
+    "company_name": "Anthropic, PBC - Class A Common",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-11-24",
+    "filed_at": "2026-11-24"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-24",
+    "filed_at": "2026-11-24"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "SPCX",
+    "company_name": "- Class A Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "$1,001 - $15,000",
+    "traded_at": "2026-11-24",
+    "filed_at": "2026-11-24"
+  },
+  {
     "politician_name": "Harriet Hageman",
     "party": "Republican",
     "chamber": "House",
@@ -1472,6 +1648,17 @@
     "amount_range": "$15,001 - $50,000",
     "traded_at": "2026-11-23",
     "filed_at": "2026-11-30"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation - Common Stock",
+    "trade_type": "BUY",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-23",
+    "filed_at": "2026-11-23"
   },
   {
     "politician_name": "Josh Gottheimer",
@@ -1980,6 +2167,17 @@
     "filed_at": "2026-11-30"
   },
   {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "ANT",
+    "company_name": "Anthropic, PBC - Class A Common",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-11-19",
+    "filed_at": "2026-11-19"
+  },
+  {
     "politician_name": "John James",
     "party": "Republican",
     "chamber": "House",
@@ -2033,6 +2231,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-17",
     "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MU",
+    "company_name": "Micron Technology, Inc. - Common",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-11-17",
+    "filed_at": "2026-11-17"
   },
   {
     "politician_name": "Harriet Hageman",
@@ -2209,6 +2418,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-13",
     "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "MU",
+    "company_name": "Micron Technology, Inc. - Common",
+    "trade_type": "BUY",
+    "amount_range": "$15,001 - $50,000",
+    "traded_at": "2026-11-13",
+    "filed_at": "2026-11-13"
   },
   {
     "politician_name": "Gilbert Cisneros",
@@ -2715,6 +2935,17 @@
     "amount_range": "$1,001 - $15,000",
     "traded_at": "2026-11-09",
     "filed_at": "2026-12-11"
+  },
+  {
+    "politician_name": "Cleo Fields",
+    "party": "Democrat",
+    "chamber": "House",
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation - Common Stock",
+    "trade_type": "SELL",
+    "amount_range": "Unknown",
+    "traded_at": "2026-11-09",
+    "filed_at": "2026-11-09"
   },
   {
     "politician_name": "Harriet Hageman",
